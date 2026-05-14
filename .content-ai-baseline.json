@@ -1,0 +1,281 @@
+{
+  "contact": {
+    "phone": "0555 123 45 67",
+    "phoneIntl": "+905551234567",
+    "whatsappNumber": "905551234567",
+    "whatsappMessage": "Merhaba, Nefes Atölyesi hakkında bilgi almak istiyorum.",
+    "email": "merhaba@nefesatolyesi.com",
+    "address": "Bağdat Caddesi No:123, Kadıköy / İstanbul",
+    "instagram": {
+      "handle": "@nefesatolyesi",
+      "url": "https://instagram.com/nefesatolyesi"
+    },
+    "hours": [
+      {
+        "day": "Hafta içi",
+        "time": "07:00 — 21:00"
+      },
+      {
+        "day": "Cumartesi",
+        "time": "09:00 — 18:00"
+      },
+      {
+        "day": "Pazar",
+        "time": "09:00 — 14:00"
+      }
+    ]
+  },
+  "nav": {
+    "logo": "Nefes Atölyesi",
+    "links": [
+      {
+        "label": "Anasayfa",
+        "href": "/"
+      },
+      {
+        "label": "Hakkımızda",
+        "href": "/hakkimizda"
+      },
+      {
+        "label": "İletişim",
+        "href": "/iletisim"
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Pratikler",
+    "title": "Bedenle, nefesle, sessizlikle.",
+    "description": "Her pratik bir başlangıç. İster temellere dön, ister derinleş — sana uygun bir alan var.",
+    "items": [
+      {
+        "title": "Hatha Yoga",
+        "description": "Temellerin sağlam, nefesin yavaş olduğu klasik pratik.",
+        "icon": "Mountain"
+      },
+      {
+        "title": "Vinyasa Flow",
+        "description": "Nefese bağlı akıcı geçişler; bedenin ritimle uyum bulur.",
+        "icon": "Waves"
+      },
+      {
+        "title": "Yin Yoga",
+        "description": "Uzun bekleyişlerle bağ dokuya, sessizliğe inen pratik.",
+        "icon": "Moon"
+      },
+      {
+        "title": "Mindfulness & Meditasyon",
+        "description": "Düşüncenin geçişine tanıklık eden rehberli oturumlar.",
+        "icon": "Sun"
+      },
+      {
+        "title": "Pranayama",
+        "description": "Nefes çalışması atölyeleri — sinir sistemine dokunan teknikler.",
+        "icon": "Wind"
+      },
+      {
+        "title": "Birebir Özel Dersler",
+        "description": "Sadece sana göre tasarlanmış, kişisel ritimde bir pratik.",
+        "icon": "User"
+      },
+      {
+        "title": "Hamile Yogası",
+        "description": "Hamileliğin her dönemine özenle uyarlanmış, güvenli pratik.",
+        "icon": "Heart"
+      }
+    ]
+  },
+  "philosophy": {
+    "eyebrow": "Felsefemiz",
+    "title": "Yoga bir performans değil, geri dönüş.",
+    "paragraphs": [
+      "Burada poz sıralamasına değil, nefesin kendisine bakıyoruz. Pratik; kendine karşı nazik olmayı, durmayı, dinlemeyi hatırlatıyor.",
+      "Her sınıf küçük, her ses yumuşak. Aceleyi dışarıda bırak — içeride sadece sen ve nefesin var."
+    ]
+  },
+  "schedule": {
+    "eyebrow": "Haftalık Program",
+    "title": "Sana uyan bir saat var.",
+    "description": "Dersler 60–75 dakika arasıdır. Yer ayırtmak için WhatsApp'tan ulaşabilirsin.",
+    "days": [
+      {
+        "day": "Pazartesi",
+        "classes": [
+          {
+            "time": "08:00",
+            "name": "Hatha Yoga",
+            "duration": "60 dk"
+          },
+          {
+            "time": "19:30",
+            "name": "Vinyasa Flow",
+            "duration": "75 dk"
+          }
+        ]
+      },
+      {
+        "day": "Salı",
+        "classes": [
+          {
+            "time": "10:00",
+            "name": "Hamile Yogası",
+            "duration": "60 dk"
+          },
+          {
+            "time": "20:00",
+            "name": "Yin Yoga",
+            "duration": "75 dk"
+          }
+        ]
+      },
+      {
+        "day": "Çarşamba",
+        "classes": [
+          {
+            "time": "08:00",
+            "name": "Pranayama",
+            "duration": "45 dk"
+          },
+          {
+            "time": "19:30",
+            "name": "Vinyasa Flow",
+            "duration": "75 dk"
+          }
+        ]
+      },
+      {
+        "day": "Perşembe",
+        "classes": [
+          {
+            "time": "12:00",
+            "name": "Mindfulness",
+            "duration": "45 dk"
+          },
+          {
+            "time": "20:00",
+            "name": "Yin Yoga",
+            "duration": "75 dk"
+          }
+        ]
+      },
+      {
+        "day": "Cuma",
+        "classes": [
+          {
+            "time": "08:00",
+            "name": "Hatha Yoga",
+            "duration": "60 dk"
+          },
+          {
+            "time": "19:00",
+            "name": "Pranayama Atölyesi",
+            "duration": "90 dk"
+          }
+        ]
+      },
+      {
+        "day": "Cumartesi",
+        "classes": [
+          {
+            "time": "10:00",
+            "name": "Vinyasa Flow",
+            "duration": "75 dk"
+          },
+          {
+            "time": "12:00",
+            "name": "Mindfulness",
+            "duration": "60 dk"
+          }
+        ]
+      },
+      {
+        "day": "Pazar",
+        "classes": [
+          {
+            "time": "10:00",
+            "name": "Yin Yoga",
+            "duration": "75 dk"
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "Hakkımızda",
+      "title": "Küçük bir oda. Geniş bir nefes.",
+      "description": "Nefes Atölyesi, hız ve gürültünün dışında durabileceğin bir alan olsun diye kuruldu."
+    },
+    "story": {
+      "title": "Hikâyemiz",
+      "paragraphs": [
+        "Nefes Atölyesi, 2019 yılında Kadıköy'ün ara sokaklarından birinde, yüksek tavanlı küçük bir odada doğdu. Başlangıçta haftada üç sınıftık; bugün de hâlâ küçük kalmayı, her öğrenciyi ismiyle tanımayı seçiyoruz.",
+        "Burada hiyerarşi yok. Yıllardır pratik yapan da ilk defa matını seren de aynı sessizliği paylaşıyor. Önemli olan kaç poz yapabildiğin değil — pratikten çıktığında bir nefes daha derin alabiliyor olman.",
+        "Mekânımız sade. Bir duvar krem, bir duvar kil rengi. Pencerede sokak, içeride sadece nefes."
+      ]
+    },
+    "instructor": {
+      "eyebrow": "Eğitmen",
+      "name": "Defne Aydın",
+      "role": "Kurucu & Baş Eğitmen",
+      "bio": [
+        "200 saat Hatha & Vinyasa, 300 saat ileri Yin sertifikalarının yanında 6 yıldır pranayama ve mindfulness eğitmenliği yapıyor.",
+        "Pratik anlayışı sade: az söz, çok dinleme. Sınıflarında nefes her zaman pozdan önce gelir."
+      ],
+      "image": "https://images.unsplash.com/photo-1593810451137-5dc55105dace?w=900&q=80",
+      "imageAlt": "Defne Aydın, yoga eğitmeni — sade bir stüdyo arka planında"
+    },
+    "gallery": {
+      "eyebrow": "Mekândan",
+      "title": "Stüdyo",
+      "images": [
+        {
+          "src": "https://images.unsplash.com/photo-1588286840104-8957b019727f?w=1000&q=80",
+          "alt": "Doğal ışıkla aydınlanmış sade yoga stüdyosu"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=1000&q=80",
+          "alt": "Ahşap zemin üzerinde serili krem yoga matları"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=1000&q=80",
+          "alt": "Pencereden gelen yumuşak öğleden sonra ışığı"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1540206395-68808572332f?w=1000&q=80",
+          "alt": "Stüdyoda asılı bitkiler ve sakin bir köşe"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1000&q=80",
+          "alt": "Meditasyon minderleri ile hazırlanmış sessiz alan"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1000&q=80",
+          "alt": "Yin yoga pratiği için döşenmiş battaniyeler"
+        }
+      ]
+    }
+  },
+  "footer": {
+    "brand": "Nefes Atölyesi",
+    "tagline": "Nefesinle yavaşla.",
+    "columns": [
+      {
+        "title": "Bağlantılar",
+        "links": [
+          {
+            "label": "Anasayfa",
+            "href": "/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/hakkimizda"
+          },
+          {
+            "label": "İletişim",
+            "href": "/iletisim"
+          }
+        ]
+      }
+    ]
+  }
+}
